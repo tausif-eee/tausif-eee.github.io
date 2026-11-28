@@ -1,205 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Academic and engineering portfolio of Tausif Ahmed, an Electrical and Electronic Engineering undergraduate at AUST." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Tausif Ahmed — Electrical and Electronic Engineering undergraduate at AUST. Academic profile, technical skills, engineering projects, and developing research interests.">
   <title>Tausif Ahmed | EEE Undergraduate</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-progress" aria-hidden="true"><span id="page-progress-bar"></span></div>
   <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">TA<span>.</span></a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Tausif Ahmed home"><span class="brand-mark">TA<span>.</span></span><span class="brand-name">TAUSIF AHMED<small>EEE UNDERGRADUATE</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#research">Research</a><a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+      </nav>
+    </div>
   </header>
-
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">ELECTRICAL &amp; ELECTRONIC ENGINEERING</p>
-        <h1>Hi, I'm <span>Tausif Ahmed.</span></h1>
-        <h2>EEE Undergraduate at AUST</h2>
-        <p class="hero-text">
-          I am an undergraduate engineering student building practical skills in
-          circuit simulation, digital system design, embedded systems and PCB design.
-          I use this website to document my academic progress and engineering projects.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my projects</a>
-          <a class="button button-secondary" href="mailto:tausifahm88@gmail.com">Contact me</a>
+  <main id="main">
+    <section class="hero section-screen" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><i class="status-dot"></i> AUST · ELECTRICAL & ELECTRONIC ENGINEERING</p>
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1 id="hero-title">Tausif <span>Ahmed.</span></h1>
+          <h2>Learning the fundamentals.<br><em>Building with purpose.</em></h2>
+          <p class="hero-intro">An Electrical and Electronic Engineering undergraduate at Ahsanullah University of Science and Technology, developing practical skills through circuit simulation, digital design, embedded systems, and engineering projects.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <b>↘</b></a><a class="button button-ghost" href="https://www.linkedin.com/in/tausif-ahmed-347268346/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <b>↗</b></a></div>
+          <div class="hero-meta"><span><b>01</b> Undergraduate engineer</span><span><b>02</b> Project-based learning</span><span><b>03</b> Research interests developing</span></div>
         </div>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/tausif-ahmed-347268346/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <!-- Add your GitHub profile URL after creating or confirming your account. -->
-          <span class="social-note">GitHub profile link coming soon</span>
+        <div class="hero-visual reveal reveal-delay" aria-label="Decorative circuit-board illustration">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="circuit-card">
+            <div class="circuit-top"><span>ENGINEERING / 001</span><span class="learning">● LEARNING</span></div>
+            <svg viewBox="0 0 520 390" role="img" aria-label="Abstract circuit traces surrounding a microcontroller">
+              <g fill="none" stroke="#285987" stroke-width="2"><path d="M20 75h105v55h62m146 0h65V65h82M20 315h95v-50h70m150 0h70v55h95M65 20v80h75m235-80v90h-45M65 370v-65h80m310 65v-70h-75"/><path d="M20 195h95m290 0h95M260 15v68m0 225v68" stroke-dasharray="4 8"/></g>
+              <g fill="#59b5ff"><circle cx="125" cy="130" r="4"/><circle cx="398" cy="65" r="4"/><circle cx="115" cy="265" r="4"/><circle cx="420" cy="320" r="4"/><circle cx="260" cy="83" r="4"/></g>
+              <rect x="185" y="105" width="150" height="180" rx="12" fill="#102c49" stroke="#59b5ff" stroke-width="2"/><rect x="205" y="127" width="110" height="136" rx="5" fill="#071426" stroke="#285987"/>
+              <g stroke="#59b5ff" stroke-width="3"><path d="M169 135h16m-16 25h16m-16 25h16m-16 25h16m-16 25h16m150-100h16m-16 25h16m-16 25h16m-16 25h16m-16 25h16M215 89v16m25-16v16m25-16v16m25-16v16m25-16v16M215 285v16m25-16v16m25-16v16m25-16v16m25-16v16"/></g>
+              <text x="260" y="174" fill="#eaf5ff" font-size="12" text-anchor="middle" font-family="monospace" letter-spacing="3">SYSTEM</text><text x="260" y="207" fill="#59b5ff" font-size="25" font-weight="700" text-anchor="middle" font-family="monospace">TA / EEE</text><text x="260" y="235" fill="#91aeca" font-size="10" text-anchor="middle" font-family="monospace" letter-spacing="2">DESIGN · TEST · LEARN</text>
+            </svg>
+            <div class="circuit-bottom"><span>SIMULATE</span><span>DESIGN</span><span>IMPLEMENT</span></div>
+          </div>
+          <div class="float-note note-one">⌁ <span>Curiosity<br><b>in motion</b></span></div><div class="float-note note-two">⌘ <span>From theory<br><b>to prototype</b></span></div>
         </div>
       </div>
-      <aside class="hero-card" aria-label="Academic snapshot">
-        <div class="card-orbit orbit-one"></div>
-        <div class="card-orbit orbit-two"></div>
-        <div class="monogram">TA</div>
-        <p class="snapshot-label">CURRENT FOCUS</p>
-        <p class="snapshot-main">Learning by<br />building.</p>
-        <div class="snapshot-line"></div>
-        <p class="snapshot-detail">Circuits · Digital systems · Embedded projects</p>
-      </aside>
+      <a class="scroll-cue" href="#about"><i></i> SCROLL TO EXPLORE</a><span class="hero-index">PORTFOLIO / 2026</span>
     </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">01 / ABOUT</p>
-        <h2>A little about me</h2>
-      </div>
-      <div class="about-grid">
-        <p class="section-lead">
-          I am pursuing a B.Sc. in Electrical and Electronic Engineering at
-          Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh.
-          I am interested in developing a strong foundation in engineering through
-          coursework, hands-on projects and continuous learning.
-        </p>
-        <div class="info-panel">
-          <div><span class="info-label">University</span><strong>AUST</strong></div>
-          <div><span class="info-label">Department</span><strong>Electrical &amp; Electronic Engineering</strong></div>
-          <div><span class="info-label">Expected graduation</span><strong>May 2029</strong></div>
-          <div><span class="info-label">Current academic stage</span><strong>Undergraduate · Third semester</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted" id="education">
+    <section class="content-section section-screen" id="about">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">02 / EDUCATION</p>
-          <h2>Academic background</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <p class="timeline-date">Undergraduate · Expected May 2029</p>
-              <h3>Ahsanullah University of Science and Technology</h3>
-              <p>B.Sc. in Electrical and Electronic Engineering · Dhaka, Bangladesh</p>
-              <p class="result">CGPA: 3.491 / 4.00 <span>(up to 2nd semester, as stated in my CV)</span></p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <p class="timeline-date">Higher Secondary Certificate</p>
-              <h3>Hamdard Public College</h3>
-              <p>Dhaka, Bangladesh</p>
-              <p class="result">GPA: 5.00 / 5.00</p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <div class="timeline-content">
-              <p class="timeline-date">Secondary School Certificate</p>
-              <h3>Khilgaon Government High School</h3>
-              <p>Dhaka, Bangladesh</p>
-              <p class="result">GPA: 4.94 / 5.00</p>
-            </div>
-          </article>
+        <div class="section-heading reveal"><p class="eyebrow">01 / PROFILE</p><h2>A little about <span>me.</span></h2><p class="section-lead">An undergraduate journey shaped by curiosity, technical learning, and the desire to understand how things work.</p></div>
+        <div class="about-layout">
+          <article class="panel reveal"><div class="panel-index">WHO I AM <span>01—03</span></div><p class="about-statement">I am an EEE undergraduate at <strong>AUST</strong>, interested in the way electrical and electronic systems move from theory to practical implementation.</p><p class="body-copy">I am developing my foundations in circuit simulation, digital system design, embedded systems, and PCB design. Through coursework and team projects, I am learning to approach engineering problems methodically: understand the requirement, design a solution, test it, and improve it.</p><p class="body-copy">I have not started formal research yet. My current priority is to strengthen my fundamentals, explore different areas of EEE, and prepare to contribute meaningfully to research in the future.</p><div class="tags"><span>Continuous learning</span><span>Hands-on projects</span><span>Research-minded</span></div></article>
+          <aside class="about-side reveal reveal-delay"><div class="stat-card"><small>UNIVERSITY</small><strong>AUST</strong><p>Ahsanullah University of Science and Technology</p></div><div class="stat-card"><small>DEPARTMENT</small><strong>EEE</strong><p>Electrical & Electronic Engineering</p></div><div class="quote-card"><b>“</b><p>Build a strong foundation. Stay curious. Keep making.</p><small>MY APPROACH TO LEARNING</small></div></aside>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">03 / TECHNICAL SKILLS</p>
-        <h2>Tools I am learning and using</h2>
-        <p class="section-subtitle">Skill levels are intentionally not rated here; I will update this section as I gain more practical experience.</p>
-      </div>
-      <div class="skills-grid">
-        <article class="skill-card"><span class="skill-index">01</span><h3>Programming</h3><p>C++</p></article>
-        <article class="skill-card"><span class="skill-index">02</span><h3>Circuit simulation</h3><p>LTspice</p></article>
-        <article class="skill-card"><span class="skill-index">03</span><h3>Digital system design</h3><p>Intel Quartus Prime</p></article>
-        <article class="skill-card"><span class="skill-index">04</span><h3>Hardware implementation</h3><p>FPGA fundamentals</p></article>
-        <article class="skill-card"><span class="skill-index">05</span><h3>Embedded systems</h3><p>ESP32 · Blynk IoT</p></article>
-        <article class="skill-card"><span class="skill-index">06</span><h3>PCB design</h3><p>Fundamentals and ongoing practice</p></article>
+    <section class="direction-section section-screen" id="direction">
+      <div class="container direction-layout">
+        <div class="direction-intro reveal"><p class="eyebrow">02 / DIRECTION</p><h2>Where I want<br>to <span>grow.</span></h2><p class="section-lead">I am exploring the breadth of EEE before committing to a specific research specialization.</p><p class="body-copy">For now, I am focusing on developing a dependable technical base and learning how engineering tools connect with real hardware.</p></div>
+        <div class="direction-list reveal reveal-delay">
+          <article><span>01</span><div><h3>Circuit analysis & simulation</h3><p>Understanding circuit behaviour and validating ideas through simulation.</p></div><b>↗</b></article>
+          <article><span>02</span><div><h3>Digital system design</h3><p>Building knowledge of digital logic, design workflows, and FPGA tools.</p></div><b>↗</b></article>
+          <article><span>03</span><div><h3>Embedded systems</h3><p>Exploring the connection between microcontrollers, sensors, and controlled hardware.</p></div><b>↗</b></article>
+          <article><span>04</span><div><h3>PCB design</h3><p>Developing practical skills in translating circuit ideas into board layouts.</p></div><b>↗</b></article>
+          <p class="direction-note"><i class="status-dot"></i> Current learning areas, not claims of formal research specialization.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section section-muted" id="projects">
+    <section class="content-section section-screen" id="education">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">04 / SELECTED PROJECT</p>
-          <h2>Engineering in practice</h2>
+        <div class="section-heading reveal"><p class="eyebrow">03 / ACADEMICS</p><h2>Education & <span>milestones.</span></h2><p class="section-lead">The academic path behind my engineering education.</p></div>
+        <div class="education-layout">
+          <div class="timeline reveal">
+            <article class="timeline-item current"><span class="timeline-dot"></span><small>UNDERGRADUATE · EXPECTED MAY 2029</small><h3>B.Sc. in Electrical & Electronic Engineering</h3><p>Ahsanullah University of Science and Technology (AUST) · Dhaka, Bangladesh</p><div class="timeline-meta"><strong>CGPA: 3.495 / 4.00</strong><span>Reported after 3rd semester</span></div></article>
+            <article class="timeline-item"><span class="timeline-dot"></span><small>HIGHER SECONDARY</small><h3>Higher Secondary Certificate (HSC)</h3><p>Hamdard Public College · Dhaka, Bangladesh</p><div class="timeline-meta"><strong>GPA: 5.00 / 5.00</strong></div></article>
+            <article class="timeline-item"><span class="timeline-dot"></span><small>SECONDARY</small><h3>Secondary School Certificate (SSC)</h3><p>Khilgaon Government High School · Dhaka, Bangladesh</p><div class="timeline-meta"><strong>GPA: 4.94 / 5.00</strong></div></article>
+          </div>
+          <aside class="academic-note reveal reveal-delay"><span class="note-icon">✳</span><small>PROGRESS</small><h3>Learning is a continuous process.</h3><p class="body-copy">I plan to update this section as I complete more semesters, take on new academic challenges, and achieve meaningful milestones.</p><a href="https://www.aust.edu/" target="_blank" rel="noopener noreferrer">Visit AUST ↗</a></aside>
         </div>
-        <article class="project-card">
-          <div class="project-topline">
-            <span class="project-type">TEAM PROJECT · REGENCORE · AUST</span>
-            <span class="project-status">Prototype</span>
-          </div>
-          <h3>Smart Grid Monitoring and Intelligent Load Management System Using IoT</h3>
-          <p class="project-description">
-            An IoT-based prototype developed using ESP32 for electrical parameter
-            monitoring and intelligent load management. The documented system features
-            priority-based load management, abnormal-current detection, automated load
-            control and a Blynk dashboard for monitoring and emergency alerts.
-          </p>
-          <div class="contribution">
-            <h4>My contributions</h4>
-            <ul>
-              <li>Programmed the ESP32 microcontroller for the project's monitoring and load-management functions.</li>
-              <li>Developed the Blynk IoT dashboard for real-time monitoring of electrical parameters, load status and emergency alerts.</li>
-              <li>Worked with sensor-based monitoring and relay control.</li>
-              <li>Presented the project at AUST.</li>
-            </ul>
-          </div>
-          <div class="tag-list">
-            <span>ESP32</span><span>C++</span><span>Blynk IoT</span><span>ACS712</span><span>Relay Module</span><span>Embedded Systems</span>
-          </div>
-          <p class="project-footnote">More details, system architecture, circuit diagrams and prototype photographs will be added after the project materials are reviewed.</p>
+      </div>
+    </section>
+
+    <section class="skills-section section-screen" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">04 / TOOLKIT</p><h2>Tools I use to <span>learn & build.</span></h2><p class="section-lead">A growing toolkit. Labels reflect current self-assessed experience, not formal certifications.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div><b>C++</b><small>INTERMEDIATE</small></div><h3>Programming</h3><p>C++</p><i><span style="width:68%"></span></i><summary>Academic programming and project work.</summary></article>
+          <article class="skill-card reveal reveal-delay"><div><b>∿</b><small>INTERMEDIATE</small></div><h3>Circuit simulation</h3><p>LTspice</p><i><span style="width:68%"></span></i><summary>Simulation and analysis of electronic circuits.</summary></article>
+          <article class="skill-card reveal reveal-delay"><div><b>FPGA</b><small>DEVELOPING</small></div><h3>Digital design</h3><p>Intel Quartus Prime · FPGA</p><i><span style="width:48%"></span></i><summary>Academic exposure to digital design workflows.</summary></article>
+          <article class="skill-card reveal"><div><b>PCB</b><small>BEGINNER</small></div><h3>Board design</h3><p>PCB design · KiCad learning</p><i><span style="width:30%"></span></i><summary>Learning component selection, placement, and routing.</summary></article>
+          <article class="skill-card reveal reveal-delay"><div><b>IoT</b><small>PROJECT USE</small></div><h3>Embedded systems</h3><p>ESP32 · Blynk IoT</p><i><span style="width:52%"></span></i><summary>Applied in the Smart Grid team prototype.</summary></article>
+          <article class="skill-card reveal reveal-delay"><div><b>EX</b><small>INTERMEDIATE</small></div><h3>Productivity</h3><p>Microsoft Excel</p><i><span style="width:62%"></span></i><summary>Academic documentation and data organization.</summary></article>
+        </div>
+        <p class="skills-footnote">Skill levels are self-assessments. Progress bars are illustrative, not test scores.</p>
+      </div>
+    </section>
+
+    <section class="content-section section-screen" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">05 / SELECTED WORK</p><h2>Projects & <span>implementation.</span></h2><p class="section-lead">A record of what I have explored, built, and learned through engineering coursework and collaboration.</p></div>
+        <article class="featured-project reveal">
+          <div class="project-visual"><div class="project-grid"></div><div class="project-chip"><small>ESP32</small><strong>IoT<br>GRID</strong><span>MONITOR / CONTROL</span></div><div class="project-caption"><span>TEAM PROJECT</span><span>PROTOTYPE</span></div></div>
+          <div class="project-copy"><div class="project-meta"><span>REGENCORE · AUST</span><span>THIRD-SEMESTER PROJECT</span></div><h3>Smart Grid Monitoring & Intelligent Load Management System Using IoT</h3><p class="body-copy">An IoT-based smart grid monitoring and load management prototype developed using ESP32. The system combines sensor-based monitoring, priority-based load management, abnormal current detection, and automated load control.</p><div class="tags"><span>ESP32</span><span>C++</span><span>Blynk IoT</span><span>ACS712</span><span>Relay module</span></div><a class="button button-primary" href="projects/smart-grid.html">Explore project details ↗</a></div>
         </article>
+        <p class="project-foot">＋ More projects will be added as I complete new coursework, experiments, and independent builds.</p>
       </div>
     </section>
 
-    <section class="section container" id="research">
-      <div class="section-heading">
-        <p class="eyebrow">05 / RESEARCH &amp; LEARNING</p>
-        <h2>A space for future work</h2>
-      </div>
-      <div class="research-panel">
-        <div class="research-mark">R<span>+</span></div>
-        <div>
-          <h3>Building a foundation for undergraduate research</h3>
-          <p>
-            I have not started a formal research project yet. This section will be updated
-            as I explore research areas, study technical literature, work with faculty and
-            develop research experience.
-          </p>
-        </div>
+    <section class="research-section section-screen" id="research">
+      <div class="container research-layout">
+        <div class="research-copy reveal"><p class="eyebrow">06 / RESEARCH JOURNEY</p><h2>Preparing for the <span>questions ahead.</span></h2><p class="section-lead">I have not started formal research yet. I am building the academic and technical foundation needed to begin responsibly.</p><p class="body-copy">At this stage, I am exploring different fields of Electrical and Electronic Engineering, learning how to read technical material, and identifying problems that may become future research questions.</p></div>
+        <div class="research-board reveal reveal-delay"><div class="board-top"><span>RESEARCH STATUS</span><b>● IN PREPARATION</b></div><div class="research-stage"><span>01</span><div><strong>Build fundamentals</strong><small>Coursework · problem solving · engineering tools</small></div><em>ONGOING</em></div><div class="research-stage"><span>02</span><div><strong>Explore research areas</strong><small>Read introductory papers and map possible directions</small></div><em>NEXT</em></div><div class="research-stage"><span>03</span><div><strong>Start a guided project</strong><small>Identify a manageable question with academic guidance</small></div><em>FUTURE</em></div><div class="research-stage"><span>04</span><div><strong>Document and share</strong><small>Publish reproducible work and technical outcomes</small></div><em>FUTURE</em></div><p class="board-footnote">A personal development roadmap, not a record of completed research.</p></div>
       </div>
     </section>
 
-    <section class="section contact-section" id="contact">
-      <div class="container contact-content">
-        <p class="eyebrow">06 / CONTACT</p>
-        <h2>Let's connect.</h2>
-        <p>For academic, project-related and professional discussions, feel free to reach out.</p>
-        <div class="contact-links">
-          <a class="button button-primary" href="mailto:tausifahm88@gmail.com">tausifahm88@gmail.com</a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/tausif-ahmed-347268346/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
-        </div>
+    <section class="contact-section section-screen" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal"><p class="eyebrow">07 / GET IN TOUCH</p><h2>Let's connect<br><span>and exchange ideas.</span></h2><p class="section-lead">Open to academic conversations, engineering collaborations, learning opportunities, and constructive feedback.</p><a class="contact-email" href="mailto:tausifahm88@gmail.com">tausifahm88@gmail.com ↗</a></div>
+        <div class="contact-links reveal reveal-delay"><a href="https://www.linkedin.com/in/tausif-ahmed-347268346/" target="_blank" rel="noopener noreferrer"><small>PROFESSIONAL NETWORK</small><strong>LinkedIn</strong><b>↗</b></a><a href="https://github.com/tausif-eee" target="_blank" rel="noopener noreferrer"><small>CODE & PROJECTS</small><strong>GitHub</strong><b>↗</b></a><a href="mailto:tausifahm88@gmail.com"><small>EMAIL</small><strong>Get in touch</strong><b>↗</b></a></div>
       </div>
+      <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#home">TA<span>.</span></a><p>Designed as a living record of learning, projects, and progress.</p><span>© <span id="year">2026</span> Tausif Ahmed</span></div></footer>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Tausif Ahmed</span>
-      <span>Personal academic portfolio · Built with HTML &amp; CSS</span>
-    </div>
-  </footer>
 </body>
 </html>
