@@ -1,0 +1,9 @@
+document.documentElement.classList.add('js');
+const menuButton=document.querySelector('.menu-toggle');
+const nav=document.querySelector('.primary-nav');
+if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!open));menuButton.setAttribute('aria-label',open?'Open navigation':'Close navigation');nav.classList.toggle('is-open',!open)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation')}))}
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver'in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver((entries,obs)=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');obs.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(i=>io.observe(i))}else{items.forEach(i=>i.classList.add('is-visible'))}
+const sections=document.querySelectorAll('main section[id]');const links=document.querySelectorAll('.primary-nav a[href^="#"]');
+if('IntersectionObserver'in window){const so=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-32% 0px -55% 0px'});sections.forEach(s=>so.observe(s))}
+const bar=document.getElementById('page-progress-bar');function progress(){if(!bar)return;const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%'}addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);progress();const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
